@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.key
+*.svault
+*.enc
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+.securevault-*.part

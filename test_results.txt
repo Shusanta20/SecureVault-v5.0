@@ -1,0 +1,17 @@
+test_cancel_encrypt_and_decrypt (test_securevault.VaultTests.test_cancel_encrypt_and_decrypt) ... ok
+test_ciphertext_header_tag_tampering (test_securevault.VaultTests.test_ciphertext_header_tag_tampering) ... ok
+test_empty_file (test_securevault.VaultTests.test_empty_file) ... ok
+test_folder_filters_and_audit (test_securevault.VaultTests.test_folder_filters_and_audit) ... ok
+test_invalid_legacy_key_is_not_replaced (test_securevault.VaultTests.test_invalid_legacy_key_is_not_replaced) ... ok
+test_legacy_compatibility (test_securevault.VaultTests.test_legacy_compatibility) ... ok
+test_multichunk_roundtrip_and_fingerprint (test_securevault.VaultTests.test_multichunk_roundtrip_and_fingerprint) ... ok
+test_no_overwrite_success_or_failure (test_securevault.VaultTests.test_no_overwrite_success_or_failure) ... ok
+test_random_salt_nonce_and_independent_aesgcm (test_securevault.VaultTests.test_random_salt_nonce_and_independent_aesgcm) ... ok
+test_truncation_and_append (test_securevault.VaultTests.test_truncation_and_append) ... ok
+test_weak_password_rejected (test_securevault.VaultTests.test_weak_password_rejected) ... ok
+test_wrong_password_no_plaintext_output (test_securevault.VaultTests.test_wrong_password_no_plaintext_output) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 8.595s
+
+OK
